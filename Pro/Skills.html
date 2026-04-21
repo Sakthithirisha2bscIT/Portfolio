@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 100px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 30px;
+        }
+
+        /* ROW */
+        .skills {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+            font-size: 17px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* COLUMNS */
+        .column {
+            flex: 1;
+        }
+        .skill {
+            margin-bottom: 25px;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .progress {
+            height: 8px;
+            background: #333;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-top: 5px;
+        }
+        .progress-bar {
+            height: 8px;
+            background: gold;
+            width: 0;
+            animation: load 2s ease forwards;
+        }
+
+        /* Animation */
+        @keyframes load {
+            from {
+                width: 0;
+            }
+        }
+
+        .html {
+            width: 95%;
+        }
+
+        .css {
+            width: 95%;
+        }
+
+        .bootstrap {
+            width: 80%;
+        }
+
+        .js {
+            width: 60%;
+        }
+
+        .react {
+            width: 80%;
+        }
+
+        .node {
+            width: 65%;
+        }
+    </style>
+
+</head>
+
+<body>
+        <li><a href="Skills.html"></a></li>
+
+
+    <div class="container">
+        <h1>My Skills</h1>
+
+        <!-- ROW -->
+        <div class="skills">
+
+            <!-- COLUMN 1 -->
+            <div class="column">
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>HTML</span><span>95%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar html"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>CSS</span><span>95%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar css"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>Bootstrap</span><span>80%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar bootstrap"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>JavaScript</span><span>60%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar js"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- COLUMN 2 -->
+            <div class="column">
+
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>React.JS</span><span>80%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar react"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>Node.JS</span><span>70%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar node"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>Express.JS</span><span>70%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar node"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">
+                        <span>MongoDB</span><span>80%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar node"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

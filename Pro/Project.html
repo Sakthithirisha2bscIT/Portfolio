@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dot & Key</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.bac{
+    text-align:center;
+    padding-top:100px;
+    background:black;
+    width:100%;
+    height:100vh;
+}
+
+h1{
+    font-size:45px;
+    color:white;
+    letter-spacing:8px;
+}
+
+.container{
+    width:360px;
+    height:400px;
+    background:linear-gradient(145deg,#ffd6e7,#ffc0d8,#ffe4ef);
+    border-radius:18px;
+    margin:50px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.container:hover{
+    transform:scale(1.05);
+}
+
+.Dot{
+    font-size:55px;
+    color:white;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+span{
+    color:black;
+}
+</style>
+</head>
+
+<body>
+<li><a href="Project.html"></a></li>
+<div class="bac">
+    <h1>MY PROJECT</h1>
+
+    <!-- Click Image/Text to Move Next Page -->
+    <a href="nextpage.html" style="text-decoration:none;">
+        <div class="container">
+            <p class="Dot">Dot <span>&</span> Key</p>
+        </div>
+    </a>
+
+</div>
+
+</body>
+</html>

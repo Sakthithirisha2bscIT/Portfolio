@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        font-family: 'Poppins',sans-serif;
+    }
+    .bac{
+        text-align: center;
+        padding-top: 100px;
+        background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+        width: 100%;
+        height: 700px;
+    }
+ h1{
+    font-size: 45px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: -360px;
+
+ }
+ h2{
+    font-size: 30px;
+    margin-left: -190px;
+    margin-top: -20px;
+    letter-spacing: 5px;
+ }
+p{
+    font-size: 25px;
+    margin-left: 190px;
+    letter-spacing: 1px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1, h2, p{
+    opacity: 0;
+    transform: translateY(60px);
+    animation: jump 0.8s ease forwards;
+}
+
+h1{
+    animation-delay: 0.2s;
+    color:cornsilk;
+    
+}
+h2{
+    animation-delay: 0.6s;
+    color:#ffffff;
+}
+p{
+    animation-delay: 1s;
+    color:#dcdcdc;
+}
+
+/* Jump animation */
+@keyframes jump {
+    0%{
+        transform: translateY(60px);
+        opacity: 0;
+    }
+    50%{
+        transform: translateY(-15px);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+</style>
+<body>
+    <li><a href="About.html"></a></li>
+    <div class="bac">
+    <h1>About</h1>
+    <h2>My Background</h2>
+<p>Hi,I’m Sakthi 
+I’m a web developer learner with skills in <br>HTML, CSS,and JavaScript.
+I love building simple and <br>creative websites and I’m working toward becoming a <br>full-stack developer.</p>
+</div>
+</body>
+</html>

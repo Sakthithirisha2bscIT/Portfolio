@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Animation</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* NAVBAR */
+ul{
+    list-style:none;
+    display:flex;
+    gap:40px;
+    background:black;
+    padding:20px;
+    justify-content:center;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+}
+a:hover{
+    color:bisque;
+}
+/* BACK */
+.Back{
+    height:100vh;
+    background:linear-gradient(120deg, black,#20303c);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 80px;
+}
+
+/* LEFT TEXT */
+.text{
+    color:white;
+}
+
+/* ANIMATION BASE */
+.fade{
+    opacity:0;
+    transform:translateY(20px);
+    animation:fadeUp 0.8s forwards;
+}
+
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* DELAY CLASSES */
+.d1{animation-delay:0.3s;}
+.d2{animation-delay:1s;}
+.d3{animation-delay:1.7s;}
+.d4{animation-delay:2.3s;}
+
+/* NAME */
+.Name{
+    font-size:55px;
+    letter-spacing:4px;
+    margin-left: 200px;
+}
+
+span{color:cadetblue;}
+
+/* ROLE */
+.Cour{
+    margin-top:15px;
+    font-size:20px;
+    margin-left: 200px;
+}
+
+/* ICONS */
+.logo{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+    margin-left: 200px;
+}
+
+.logo img{
+    height:45px;
+}
+
+/* IMAGE */
+.glow-ring img{
+    width:400px;
+    height:350px;
+    border-radius:50%;
+    border:10px solid black;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+    <li><a href="Home">Home</a></li>
+    <li><a href="About.html">About</a></li>
+    <li><a href="Skills.html">Skills</a></li>
+    <li><a href="Project.html">Project</a></li>
+    <li><a href="Content.html">Content</a></li>
+</ul>
+</nav>
+
+<div class="Back">
+ <div class="text">
+         <h1 class="Name fade d1"> Hi<span>,</span> I<span>'</span>M<br> SAKTHI THIRISHA<span>.</span></h1>
+        <p class="Cour fade d2">MERN STACK DEVELOPER</p>
+         <div class="logo fade d3">
+            <img src="/4100036.png" alt="logo1">
+            <img src="/1177585.png" alt="logo2">
+            <img src="/14063266.png" alt="logo3">
+            <img src="/4494498.png" alt="logo4">
+
+        </div>
+
+    </div>
+
+    <div class="glow-ring fade d4">
+        <img src="/InShot_20260406_212756734.jpg">
+    </div>
+
+</div>
+
+</body>
+</html>
